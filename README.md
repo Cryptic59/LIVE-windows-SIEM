@@ -69,4 +69,8 @@ Lock the workstation (Win + L) and enter an invalid password 3 times within 60 s
 sql
 SELECT * FROM live_siem_db.security_alerts ORDER BY alert_id DESC;
 Use code with caution.
+## 📸 Proof of Execution
+![Live SIEM Alert](live_siem_alert.png)
 
+
+![MySQL Security Alerts Table](mysql-alerts.png)
